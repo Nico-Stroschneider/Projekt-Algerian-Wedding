@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36">
+  <diagram name="Seite-1" id="Y5eLkT8h_9Rq4JvCuojU">
+    <mxGraphModel dx="6174" dy="3321" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LQJKAL_5XNiulHotM0ct-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="91.96" width="1992" x="400" y="32.06" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#666666;fontSize=16;" value="Logo&#xa;200 × 70" vertex="1">
+          <mxGeometry height="120" width="270" x="50" y="18.04" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" value="Nav Item 1" vertex="1">
+          <mxGeometry height="35" width="125" x="530" y="60.54" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-4" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" value="Nav Item 2" vertex="1">
+          <mxGeometry height="35" width="125" x="1000" y="60.54" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-5" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" value="Nav Item 3" vertex="1">
+          <mxGeometry height="35" width="125" x="1690" y="60.54" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-6" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" value="Nav Item 4" vertex="1">
+          <mxGeometry height="35" width="125" x="2120" y="60.54" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#777777;fontSize=20;" value="Hero Image&lt;br&gt;1560&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;× 450&lt;/span&gt;" vertex="1">
+          <mxGeometry height="780" width="2303" x="89" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#777777;fontSize=17;" value="Sub Banner&lt;br&gt;820&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;× 375&lt;/span&gt;" vertex="1">
+          <mxGeometry height="375" width="820" x="830" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-12" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;" value="Featured Section Heading" vertex="1">
+          <mxGeometry height="40" width="430" x="1842" y="1451" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-14" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#777777;fontSize=16;" value="Call To Action" vertex="1">
+          <mxGeometry height="99" width="338" x="1842" y="1850" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#777777;fontSize=16;" value="Full Width Background" vertex="1">
+          <mxGeometry height="210" width="2312" x="80" y="2080" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-16" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontColor=#4f81bd;" value="Scrollable Container" vertex="1">
+          <mxGeometry height="25" width="190" x="2102" y="1421" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#777777;fontSize=17;" value="Sub Banner&lt;br&gt;550&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;× 375&lt;/span&gt;" vertex="1">
+          <mxGeometry height="375" width="550" x="89" y="1015" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#777777;fontSize=17;" value="Sub Banner&lt;br&gt;550 × 375" vertex="1">
+          <mxGeometry height="375" width="550" x="1842" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="LQJKAL_5XNiulHotM0ct-22" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;" value="&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Text&lt;/b&gt;" vertex="1">
+          <mxGeometry height="620" width="1691" x="89" y="1430" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
